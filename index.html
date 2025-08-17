@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algebra Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div id="start-screen" class="screen">
+            <h1>Algebra Quiz</h1>
+            <p>Test your algebra skills with this fun quiz!</p>
+            <button id="start-btn" class="btn">Start Quiz</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hidden">
+            <div class="header">
+                <div id="question-number">Question 1/5</div>
+                <div id="score">Score: 0</div>
+            </div>
+            <div id="question"></div>
+            <div id="options" class="options"></div>
+            <button id="next-btn" class="btn hidden">Next</button>
+        </div>
+
+        <div id="result-screen" class="screen hidden">
+            <h2>Quiz Completed!</h2>
+            <p>Your score: <span id="final-score">0</span>/5</p>
+            <button id="restart-btn" class="btn">Try Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
